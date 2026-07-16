@@ -1,4 +1,4 @@
-package com.example.tech_solutionor_pos
+package testing.techsolutionor.com
 
 import io.flutter.embedding.android.FlutterActivity
 

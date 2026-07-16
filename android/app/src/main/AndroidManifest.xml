@@ -8,7 +8,7 @@
 
 
     <application
-        android:label="tech_solutionor_pos"
+        android:label="Tech Solutionor POS"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity
